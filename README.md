@@ -19,7 +19,7 @@ Game folder: `~/.local/share/Steam/steamapps/common/SurrounDead` (Linux), `C:\Pr
 
 | Mod | Link | Install | Notes |
 |---|---|---|---|
-| SDCoop | https://github.com/Chepchek/SurrounDead-Coop/releases | extract the archive into the game folder; uninstall: delete `dwmapi.dll` and `ue4ss/` | co-op, alpha; config `ue4ss/Mods/SDCoop/config.ini` |
+| SDCoop | https://github.com/Chepchek/SurrounDead-Coop/releases | extract the archive into the game folder; uninstall: delete `dwmapi.dll` and `ue4ss/` | co-op, alpha; config `ue4ss/Mods/SDCoop/config.ini`; extra vehicle seats: copy [`SDCoop/sdc_vehseats.lua`](SDCoop/sdc_vehseats.lua) into `ue4ss/Mods/SDCoop/scripts/` (newer than the release, replace it; `vehicle_seats` config, `sdcoop_seat` console command) |
 | MiniMap | https://www.nexusmods.com/surroundead/mods/161 | `Minimap/` | needs a GPS; settings `config.lua` |
 | Scavenger's QoL | https://www.nexusmods.com/surroundead/mods/182 | `ScavengersQoL/` | regular zip, not zDEV; settings `Scripts/config.lua` |
 | SD Crafting | https://www.nexusmods.com/surroundead/mods/165 | `SD_Crafting/` + pak `SD_Crafting_P.pak` | conflicts with mods editing `DT_CraftingTableTypes` or loot tables |
