@@ -26,6 +26,7 @@ Game folder: `~/.local/share/Steam/steamapps/common/SurrounDead` (Linux), `C:\Pr
 | SD Stacks | https://www.nexusmods.com/surroundead/mods/163 | `SD_Stacks/` (adjustable version, no pak) | conflicts with any mod editing item data assets |
 | SD Storage | https://www.nexusmods.com/surroundead/mods/164 | `SD_Storage/` | after loading a save, wait about 15 s |
 | KranesBiggerBackpacks | https://www.nexusmods.com/surroundead/mods/193 | `KranesBiggerBackpacks/` | own mod ([source](https://github.com/LeeKrane/SD-KranesBiggerBackpacks)); doubles all 13 backpacks; empty bags before removing |
+| CL50 NVG Enhancer | https://www.nexusmods.com/surroundead/mods/128 | pak `CL50_NVG_ENHANCER_P.pak` | untested |
 | Nailed Bat - Restored | https://www.nexusmods.com/surroundead/mods/185 | `TH_RestoredNailedBat_Probe/` + pak `TH_RestoredNailedBat_P.pak` | recipe missing: reopen the bench or press F8; untested with SD Crafting |
 
 Co-op: only SDCoop and KranesBiggerBackpacks (short test) were tried together. Dropped: SurrounSync (conflicts with SDCoop), 0.7.1g-only mods, Richer Traders, Black Ops Large Coyote Backpack, Use SMGs as Sidearm.
